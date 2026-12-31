@@ -17,6 +17,9 @@ Canonical source: https://somersetwindowcleaning.co.uk
 - `sweep/swc-sweep-side.png`: 1014×420, the top right of the Sweep email header: red ribbon, black panel, white wordmark; displayed at 338×140
 - `sweep/swc-sweep-floor.png`: 1800×180, the ribbon running out to the left under it; displayed at 600×60
 - `sweep/swc-sweep-close.png`: 1800×252, the ribbon returning into black at the foot of a Sweep email; displayed at 600×84
+- `swc-email-logo-ink.png`: 840×297, the unchanged ink logo on white; the Squeegee email header since the new look, displayed at 154×54
+- `swc-email-drawing-cleaning.jpg`: 1000×373, ink and wash drawing of the van outside a house; displayed at 600×224
+- `swc-email-drawing-house.jpg`: 1200×676, the wider drawing with the Tor; displayed at 600×338
 
 Logo is white-on-transparent. Place on a dark background or use the navy/charcoal variant from the website when needed on light backgrounds.
 
